@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Aid Society - Register</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body id="register-page" class="page register-page">
+
+        <header id="site-header" class="site-header">
+            <img src="/img/aidsociety.png" alt="AidSocietyLogo" class="logo">
+
+            <nav id="main-nav" class="main-nav">
+                <ul id="nav-list" class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" id="nav-about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="register.html" id="nav-register" class="nav-link active">Register</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" id="nav-login" class="nav-link">Login</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main-content" class="main-content">
+            <div class="title">
+                <h2 id="register-title" class="section-title">
+                    Helping hands, fuller plate
+                </h2>
+            </div>
+            <div id="registration-container" class="registration-container">
+
+                <form 
+                    id="register-form" 
+                    class="register-form" 
+                    action="/register" 
+                    method="POST"
+                >   
+                    <h3 class="form-title">
+                        Create an account
+                    </h3>
+                    <div class="form-group" id="group-username">
+                        <label for="username" class="form-label">Username:</label>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            name="username" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group" id="group-email">
+                        <label for="email" class="form-label">Email:</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group" id="group-password">
+                        <label for="password" class="form-label">Password:</label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group" id="group-confirm-password">
+                        <label for="confirm_password" class="form-label">Confirm Password:</label>
+                        <input 
+                            type="password" 
+                            id="confirm_password" 
+                            name="confirm_password" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+                    <p class="register-to-login">Already have an account? Login <a href="login.html">here</u></a></p>
+                    <input 
+                        type="submit" 
+                        id="register-submit" 
+                        class="btn btn-primary"
+                        value="Register"
+                    >
+                </form>
+                <div id="image-container" class="image-container">
+                    <img 
+                        src="https://wpcdn.us-east-1.vip.tn-cloud.net/www.hawaiibusiness.com/content/uploads/2023/01/b/t/02-23-heroes-1800x1200-fob-whats-next-foodbank.jpg" 
+                        alt="Registration illustration" 
+                        id="register-image" 
+                        class="register-image"
+                    >
+                </div>
+            </div>
+        </main>
+
+        <footer id="site-footer" class="site-footer">
+            <p id="footer-text">&copy; 2025 Aid Society Project</p>
+        </footer>
+
+    </body>
+</html>

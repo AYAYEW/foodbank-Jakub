@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aid Society – Manage Shifts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page shifts-page">
+
+    <header id="site-header" class="site-header">
+        <img src="/img/aidsociety.png" alt="AidSocietyLogo" class="logo">
+        <nav id="main-nav" class="main-nav">
+            <ul id="nav-list" class="nav-list">
+                <li class="nav-item">
+                    <a href="index.html" id="nav-about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="clients.html" id="nav-clients" class="nav-link">Clients</a>
+                </li>
+                <li class="nav-item">
+                    <a href="volunteer.html" id="nav-volunteer" class="nav-link">Volunteer</a>
+                </li>
+                <li class="nav-item">
+                    <a href="shifts.html" id="nav-shifts" class="nav-link nav-link active" >Shifts</a>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="shift-hero">
+            <h1 class="shift-hero-title">Helping starts here</h1>
+        </div>
+        
+
+        <div class="shift-container">
+            <h2 class="shift-container-title">Manage shifts</h2>
+
+            <div class="shift-toolbar">
+                <div class="shift-date">
+                    <span>15/01/2026</span>
+                    <button>&lt;</button>
+                    <button>&gt;</button>
+                </div>
+                <button class="add-shift-btn">+ Add Shift</button>
+            </div>
+
+            <div class="shift-header-row">
+                <div>Volunteer ID</div>
+                <div>Date (DD/MM/YYYY)</div>
+                <div>Time</div>
+                <div>Edit</div>
+                <div>Remove</div>
+            </div>
+
+            <div class="shift-row">
+                <div>Abdullah</div>
+                <div>15/01/2026</div>
+                <div>10.00</div>
+                <div class="shift-edit">✏️</div>
+                <div class="shift-delete">✖</div>
+            </div>
+
+            <div class="shift-row">
+                <div>Vasco</div>
+                <div>15/01/2026</div>
+                <div>14.00</div>
+                <div class="shift-edit">✏️</div>
+                <div class="shift-delete">✖</div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Shift Modal -->
+    <div id="shift-modal" class="shift-modal hidden">
+        <div class="shift-modal-card">
+            <h2 id="modal-title">Add Shift</h2>
+
+            <form id="shift-form">
+                <div class="modal-group">
+                    <label>Name</label>
+                    <input type="text" id="shift-name" required>
+                </div>
+
+                <div class="modal-group">
+                    <label>Date</label>
+                    <input type="date" id="shift-date" required>
+                </div>
+
+                <div class="modal-group">
+                    <label>Time</label>
+                    <input type="time" id="shift-time" required>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="submit" class="modal-btn">Add Shift</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>

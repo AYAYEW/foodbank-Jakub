@@ -1,0 +1,790 @@
+/* =========================
+   Global reset & base
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: DM Sans, sans-serif;
+}
+
+body {
+    background-color: #25A244;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* =========================
+   Header
+========================= */
+.logo {
+    width: auto;
+    height: 70px;
+;
+}
+.site-header {
+    background-color: #155D27;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    position:sticky;
+    top:0;
+    z-index: 1000;  
+}
+
+.site-title {
+    font-size: 30px;
+    font-weight: bold;
+    padding-right: 1150px;
+}
+
+.main-nav .nav-list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 25px;
+    opacity: 0.8;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    opacity: 1;
+    font-weight: 600;
+}
+
+/* =========================
+   Main layout
+========================= */
+.main-content{
+    padding: 60px;
+}
+.section-title {
+    font-size: 60px;
+    text-align: center;
+    margin-bottom: 60px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   Clients page layout
+========================= */
+.clients-page .main-content {
+    padding: 0;
+}
+.clients-title {
+    font-size: 60px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+/* Title section (green banner) */
+.clients-page .title {
+    background-color: #25A244;
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.shifts-page .main-content {
+    padding: 0;
+}
+/* Hero image + title */
+.shift-hero {
+    background-image: url('../img/image_3.png');
+        background-size: cover;
+        width: 100%;
+        height: 400px;
+    }
+
+.shift-hero-title {
+    position: relative;
+    top: 200px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 64px;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;x
+}
+
+/* =========================
+   Registration layout
+========================= */
+.registration-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.register-form {
+    background-color: #155D27;
+    border-radius: 24px;
+    padding: 30px 50px 44px 50px;
+    width: 600px;
+    height: 520px;
+}
+
+/* Container for form + image */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#registration-container {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+/* =========================
+   Login layout (same as register)
+========================= */
+.login-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.login-form {
+    background-color: #155D27;
+    border-radius: 24px;
+    padding: 80px 40px 40px 40px;
+    width: 600px;
+    height: 450px;
+    
+}
+
+/* Container for form + image */
+#login-container {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+/* =========================
+   Distribution page layout
+========================= */
+/* .distribution-page {
+    background-color: #155D27;
+} */
+
+.distribution-page .main-content {
+    padding: 0;
+}
+
+.distribution-container {
+    position: relative;
+    width: 100%;
+}
+
+/* =========================
+   Form styling
+========================= */
+.form-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-label {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-input {
+    padding: 9px 16px;
+    border-radius: 999px;
+    border: none;
+    outline: none;
+    background-color: #D9F5C9;
+    font-size: 14px;
+    color: #155D27;
+}
+
+.form-input::placeholder {
+    color: #155D27;
+}
+
+.register-to-login {
+    font-size: 13px;
+    margin-top: 2px;
+}
+/* =========================
+   Clients signup form
+========================= */
+.signup-form {
+    position: relative;
+    z-index: 2;
+    background-color: #155D27;
+    border-radius: 24px;
+    padding: 40px 50px 44px 50px;
+    width: 600px;
+    text-align: left;
+}
+
+/* Form description text */
+.form-description {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* Ensure button placement matches design */
+#clients-submit {
+    margin-top: 25px;
+}
+/* =========================
+   Hero section with title
+========================= */
+.distribution-page .section-title {
+    position: absolute;
+    margin: 50px 0 0px 50%;
+    transform: translateX(-50%);
+    font-size: 80px;
+    font-weight: 700;
+    color: #155D27;
+    z-index: 10;
+    text-align: center;
+    width: 100%;
+}
+
+.distribution-image {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+    display: block;
+    z-index: -1;
+}
+
+/* =========================
+   Distribution info card (overlaid on image)
+========================= */
+.distribution-info {
+    position: absolute;
+    margin-top: 220px;
+    left: 50%;
+    margin-bottom: 100px;;
+    transform: translateX(-50%);
+    background-color: #25A244;
+    border-radius: 24px;
+    padding: 50px 70px;
+    text-align: center;
+    max-width: 900px;
+    width: 85%;
+    z-index: 15;
+}
+
+.collection-message {
+    font-size: 24px;
+    margin-bottom: 35px;
+    line-height: 1.6;
+    color: #ffffff;
+}
+
+#collection-date {
+    font-weight: 700;
+}
+
+/* =========================
+   Share details (dark green box inside card)
+========================= */
+.share-details {
+    background-color: #155D27;
+    border-radius: 24px;
+    padding: 35px 50px;
+    margin: 0 auto;
+}
+
+.share-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.share-list {
+    list-style: none;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.share-item {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.cancel-text {
+    text-align: center;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.cancel-link {
+    cursor: pointer;
+    text-decoration: underline;
+    font-style: italic;
+    color: #ffffff;
+}
+
+.cancel-link:hover {
+    opacity: 0.8;
+}
+
+/* =========================
+   Reschedule section (at bottom)
+========================= */
+.reschedule-section {
+    background-color: #155D27;
+    padding: 60px 80px;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    
+}
+
+.reschedule-title {
+    font-size: 32px;
+    font-weight: 600;
+    margin-left: 200px;
+    margin-bottom: 30px;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+.reschedule-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.reschedule-form .form-label {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.reschedule-form .form-input {
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    background-color: #D9F5C9;
+    font-size: 16px;
+    color: #155D27;
+    width: 250px;
+}
+
+#reschedule-submit {
+    align-self: flex-start;
+    margin-top: 15px;
+    margin-right: 20px;
+    padding: 10px 32px;
+    font-size: 16px;
+}
+
+.reschedule-section .reschedule-image {
+    flex: 1;
+    max-width: 450px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-right: 190px;
+}
+
+/* Shift card container */
+.shift-container {
+    background-color: #155D27;
+    border-radius: 32px;
+    width: 70%;
+    margin: 100px auto 100px auto;
+    padding: 40px 50px;
+}
+
+/* Section title */
+.shift-container-title {
+    position: relative;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* Date + add shift row */
+.shift-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.shift-date {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.shift-date span {
+    background-color: #25A244;
+    padding: 10px 22px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.shift-date button {
+    background-color: #25A244;
+    border: none;
+    color: #ffffff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.add-shift-btn {
+    background-color: #25A244;
+    border: none;
+    color: #ffffff;
+    padding: 12px 26px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Table header */
+.shift-header-row {
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr 1fr 1fr;
+    margin-bottom: 15px;
+    font-weight: 600;
+    padding: 0 20px;
+}
+
+/* Shift rows */
+.shift-row {
+    background-color: #25A244;
+    border-radius: 24px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 2fr 2fr 1fr 1fr 1fr;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Icons */
+.shift-edit,
+.shift-delete {
+    text-align: center;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.shift-delete {
+    background-color: #e74c3c;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.shift-modal {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.shift-modal.hidden {
+    display: none;
+}
+
+.shift-modal-card {
+    background-color: #155D27;
+    border-radius: 32px;
+    padding: 50px 60px;
+    width: 500px;
+    max-width: 90%;
+}
+
+.shift-modal-card h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+/* Inputs */
+.modal-group {
+    margin-bottom: 30px;
+}
+
+.modal-group label {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.modal-group input {
+    width: 100%;
+    padding: 18px 24px;
+    border-radius: 999px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Button */
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.modal-btn {
+    background-color: #25A244;
+    color: #ffffff;
+    border: none;
+    padding: 16px 36px;
+    border-radius: 999px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.modal-btn:hover {
+    opacity: 0.9;
+}
+
+/* =========================
+   Form + image container
+========================= */
+.form-container {
+    position: relative;
+    width: 100%;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Background image */
+.side-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.shift-image {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* =========================
+   Button
+========================= */
+.btn {
+    cursor: pointer;
+    border: none;
+    border-radius: 999px;
+    padding: 14px 24px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #25A244;
+    color: #ffffff;
+    align-self: flex-end;
+    margin-top: 20px;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+}
+
+/* =========================
+   Image section
+========================= */
+.image-container {
+    width: 50%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.register-image {
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+}
+
+/* =========================
+   Login image
+========================= */
+.login-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* =========================
+   Footer
+========================= */
+.site-footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 900px) {
+    #registration-container {
+        flex-direction: column;
+    }
+
+    .register-form {
+        width: 100%;
+    }
+
+    .image-container {
+        width: 100%;
+        height: 300px;
+    }
+
+    .section-title {
+        font-size: 36px;
+    }
+}
+
+/* =========================
+   Responsive (login)
+========================= */
+@media (max-width: 900px) {
+    #login-container {
+        flex-direction: column;
+    }
+
+    .login-form {
+        width: 100%;
+    }
+}
+@media (max-width: 900px) {
+    .clients-page .title {
+        padding: 60px 30px;
+    }
+
+    .signup-form {
+        width: 90%;
+    }
+
+    .form-container {
+        min-height: 500px;
+    }
+}
+
+/* =========================
+   Responsive for distribution
+========================= */
+@media (max-width: 900px) {
+    .distribution-page .section-title {
+        font-size: 48px;
+        top: 150px;
+    }
+
+    .distribution-image {
+        height: 500px;
+    }
+
+    .distribution-info {
+        top: 300px;
+        padding: 40px 30px;
+        width: 90%;
+    }
+
+    .collection-message {
+        font-size: 18px;
+    }
+
+    .share-details {
+        padding: 30px 25px;
+    }
+
+    .share-item {
+        font-size: 16px;
+    }
+
+    .reschedule-section {
+        flex-direction: column;
+        padding: 40px 30px;
+        gap: 30px;
+        margin-top: 50px;
+    }
+
+    .reschedule-title {
+        font-size: 26px;
+    }
+
+    .reschedule-form .form-input {
+        width: 100%;
+    }
+
+    .reschedule-section .side-image {
+        max-width: 100%;
+        width: 100%;
+        height: 250px;
+    }
+
+    #reschedule-submit {
+        align-self: stretch;
+    }
+}
+
+/* =========================
+   Responsive – shifts
+========================= */
+@media (max-width: 900px) {
+    .shift-container {
+        padding: 30px 25px;
+    }
+
+    .shift-header-row,
+    .shift-row {
+        grid-template-columns: 1.5fr 1.5fr 1fr 1fr 1fr;
+        font-size: 14px;
+    }
+
+    .shift-hero-title {
+        font-size: 40px;
+    }
+}

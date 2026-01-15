@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Aid Society - Clients Signup</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body id="clients-page" class="page clients-page">
+
+        <header id="site-header" class="site-header">
+            <img src="/img/aidsociety.png" alt="AidSocietyLogo" class="logo">
+
+            <nav id="main-nav" class="main-nav">
+                <ul id="nav-list" class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" id="nav-about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="clients.html" id="nav-clients" class="nav-link active">Clients</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="volunteer.html" id="nav-volunteer" class="nav-link">Volunteer</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main id="main-content" class="main-content">
+            <div class="clients-title">
+                <h2 class="clients-title">
+                    Support that matters
+                </h2>
+            </div>
+            <div id="form-container" class="form-container">
+
+                <form 
+                    id="clients-signup-form"
+                    class="signup-form"
+                    action="/clients"
+                    method="POST"
+                >
+                    <p id="form-description" class="form-description">
+                        Fill up your personal information!
+                    </p>
+
+                    <div id="group-name" class="form-group">
+                        <label for="name" class="form-label">Full Name:</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+                    <div id="group-birth" class="form-group">
+                        <label for="birth" class="form-label">Birth Date:</label>
+                        <input 
+                            type="date" 
+                            id="birth" 
+                            name="birth" 
+                            class="form-input"
+                            required
+                        >
+                    </div>
+
+                    <input 
+                        type="submit" 
+                        id="clients-submit" 
+                        class="btn btn-primary"
+                        value="Sign Up"
+                    >
+                </form>
+
+                <img 
+                    src="https://azfoodhelp.org/wp-content/uploads/2024/07/food-product.jpg" 
+                    alt="Client support illustration" 
+                    id="clients-image"
+                    class="side-image"
+                >
+            </div>
+        </main>
+
+        <footer id="site-footer" class="site-footer">
+            <p id="footer-text" class="footer-text">
+                &copy; 2025 Aid Society Project
+            </p>
+        </footer>
+
+    </body>
+</html>
